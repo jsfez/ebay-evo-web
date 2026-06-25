@@ -1,0 +1,2 @@
+import{f as a,w as s,i as $}from"./_DAAV6Gvo.js";import"./_feanDeFr.js";import{$ as o,a as e,b as n,c as m}from"./_C6elTC8i.js";import{$walks as p,$template as _,$setup as u}from"./_CL53AWEL.js";import"./_nNPRAdb2.js";const c=t=>{u(t.a)},i=s("LG9Nx40",(t=>`<!>${t}<!>`)(_),(t=>`b/${t}&b`)(p),c),r=t=>{n(t.a),m(t.a,i(t))};a("PZyJjOc",(t=>`<!>${t}<!>`)(e),(t=>`b/${t}&b`)(o),r);$();
+//# sourceMappingURL=accessibility.techniques.roving-tabindex-BoMoGn6J.js.map
