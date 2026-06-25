@@ -1,0 +1,2 @@
+import{f as a,w as s,aB as n,aC as o,aD as $,i as e}from"./_WfyVatDW.js";import"./_Cs6ijLQD.js";import{$ as _,a as p,b as u,c as i}from"./_BTMZ51nX.js";import"./_CveQ2hbi.js";const m=t=>{$(t.a)},c=s("iWEHgp2",(t=>`<!>${t}<!>`)(o),(t=>`b/${t}&b`)(n),m),r=t=>{u(t.a),i(t.a,c(t))};a("aTjuJKW",(t=>`<!>${t}<!>`)(p),(t=>`b/${t}&b`)(_),r);e();
+//# sourceMappingURL=components.calendar.accessibility-BLkX9Rsf.js.map
