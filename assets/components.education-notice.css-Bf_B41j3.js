@@ -1,2 +1,0 @@
-import{a,w as s,cC as n,cD as o,cE as $,i as e}from"./_tjx9_Cy0.js";import"./_D1GW-ros.js";import{$ as c,a as _,b as p,c as u}from"./_5cqPtQxQ.js";import"./_DJgTPrgM.js";const m=t=>{$(t.a)},i=s("CC629Pf",(t=>`<!>${t}<!>`)(o),(t=>`b/${t}&b`)(n),m),r=t=>{p(t.a),u(t.a,i(t))};a("WuCr8p3",(t=>`<!>${t}<!>`)(_),(t=>`b/${t}&b`)(c),r);e();
-//# sourceMappingURL=components.education-notice.css-Bf_B41j3.js.map
