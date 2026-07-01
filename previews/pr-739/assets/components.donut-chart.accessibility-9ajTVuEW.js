@@ -1,0 +1,2 @@
+import{a,w as s,cq as n,cr as o,cs as $,i as e}from"./_BVvyOwFN.js";import"./_Y97Q2S1Y.js";import{$ as c,a as _,b as p,c as m}from"./_BZpO-z8N.js";import"./_BhRWMV4S.js";const r=t=>{$(t.a)},u=s("GecjpPK",(t=>`<!>${t}<!>`)(o),(t=>`b/${t}&b`)(n),r),i=t=>{p(t.a),m(t.a,u(t))};a("Dg1SrT6",(t=>`<!>${t}<!>`)(_),(t=>`b/${t}&b`)(c),i);e();
+//# sourceMappingURL=components.donut-chart.accessibility-9ajTVuEW.js.map
