@@ -1,0 +1,2 @@
+import{a,w as s,aW as n,aX as o,aY as $,i as e}from"./_lGy_Nyz5.js";import"./_BjObglqH.js";import{$ as m,a as _,b as p,c as u}from"./_DCdM7ZqO.js";import"./_e6qT-2z3.js";const c=t=>{$(t.a)},i=s("m0tSMm0",(t=>`<!>${t}<!>`)(o),(t=>`b/${t}&b`)(n),c),r=t=>{p(t.a),u(t.a,i(t))};a("vNA46G7",(t=>`<!>${t}<!>`)(_),(t=>`b/${t}&b`)(m),r);e();
+//# sourceMappingURL=components.carousel.accessibility-B-r-1rfx.js.map

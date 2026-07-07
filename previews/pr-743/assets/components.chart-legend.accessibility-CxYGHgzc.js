@@ -1,0 +1,2 @@
+import{a,w as s,bc as n,bd as o,be as $,i as e}from"./_lGy_Nyz5.js";import"./_BjObglqH.js";import{$ as _,a as c,b as i,c as m}from"./_DCdM7ZqO.js";import"./_e6qT-2z3.js";const p=t=>{$(t.a)},u=s("zk54iM9",(t=>`<!>${t}<!>`)(o),(t=>`b/${t}&b`)(n),p),b=t=>{i(t.a),m(t.a,u(t))};a("rP8zAo8",(t=>`<!>${t}<!>`)(c),(t=>`b/${t}&b`)(_),b);e();
+//# sourceMappingURL=components.chart-legend.accessibility-CxYGHgzc.js.map
