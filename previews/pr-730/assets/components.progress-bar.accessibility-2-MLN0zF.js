@@ -1,2 +1,0 @@
-import{a,w as s,hg as n,hh as o,hi as $,i as e}from"./_BBabNYZ3.js";import"./_lUtbces6.js";import{$ as _,a as i,b as m,c as p}from"./_Bdt32t3R.js";import"./_CPfRSTKJ.js";const u=t=>{$(t.a)},c=s("HjbNH0J",(t=>`<!>${t}<!>`)(o),(t=>`b/${t}&b`)(n),u),r=t=>{m(t.a),p(t.a,c(t))};a("UsmH0ri",(t=>`<!>${t}<!>`)(i),(t=>`b/${t}&b`)(_),r);e();
-//# sourceMappingURL=components.progress-bar.accessibility-2-MLN0zF.js.map
