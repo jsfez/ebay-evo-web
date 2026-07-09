@@ -1,2 +1,0 @@
-import{a,w as n,J as s,K as o,L as $,i as e}from"./_C96xU6tA.js";import"./_Dosp3BzK.js";import{$ as u,a as _,b as c,c as m}from"./_6S_KD3K4.js";import"./_iDlt3abL.js";const p=t=>{$(t.a)},i=n("nnduhVA",(t=>`<!>${t}<!>`)(o),(t=>`b/${t}&b`)(s),p),r=t=>{c(t.a),m(t.a,i(t))};a("WHc8Wuj",(t=>`<!>${t}<!>`)(_),(t=>`b/${t}&b`)(u),r);e();
-//# sourceMappingURL=components.accordion.accessibility-lYq2xWIj.js.map
