@@ -1,2 +1,0 @@
-import{a,w as s,i as o}from"./_D4pXwudX.js";import"./_ChikwPOM.js";import{$,a as e,b as n,c as m}from"./_CgoMxmMX.js";import{$walks as p,$template as u,$setup as _}from"./_CsJ2T3_2.js";import"./_Bd9MRSgJ.js";import"./_CK6hD9PG.js";const i=t=>{_(t.a)},r=s("tRDmNUe",(t=>`<!>${t}<!>`)(u),(t=>`b/${t}&b`)(p),i),c=t=>{n(t.a),m(t.a,r(t))};a("u3nsVTS",(t=>`<!>${t}<!>`)(e),(t=>`b/${t}&b`)($),c);o();
-//# sourceMappingURL=accessibility.anti-patterns-BqWfOii8.js.map
