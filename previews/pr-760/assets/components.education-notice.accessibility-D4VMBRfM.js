@@ -1,0 +1,2 @@
+import{f as a,w as n,cC as s,cD as o,cE as $,i as e}from"./_w3tY2yU8.js";import"./_BwOc-Fgu.js";import{$ as _,a as c,b as p,c as m}from"./_CTRrkCJn.js";import"./_CqNiOd2d.js";const u=t=>{$(t.a)},i=n("xn_HR_n",(t=>`<!>${t}<!>`)(o),(t=>`b/${t}&b`)(s),u),r=t=>{p(t.a),m(t.a,i(t))};a("bU2pSrc",(t=>`<!>${t}<!>`)(c),(t=>`b/${t}&b`)(_),r);e();
+//# sourceMappingURL=components.education-notice.accessibility-D4VMBRfM.js.map
