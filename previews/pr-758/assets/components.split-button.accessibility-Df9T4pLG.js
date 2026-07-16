@@ -1,0 +1,2 @@
+import{f as a,w as o,j4 as s,j5 as n,j6 as $,i as e}from"./_DMqb-GMj.js";import"./_BGc4fWaI.js";import{$ as _,a as m,b as p,c as u}from"./_V89zQ3kA.js";import"./_DzFMRYsI.js";const c=t=>{$(t.a)},i=o("QKCoIo0",(t=>`<!>${t}<!>`)(n),(t=>`b/${t}&b`)(s),c),r=t=>{p(t.a),u(t.a,i(t))};a("Dwg43kw",(t=>`<!>${t}<!>`)(m),(t=>`b/${t}&b`)(_),r);e();
+//# sourceMappingURL=components.split-button.accessibility-Df9T4pLG.js.map
