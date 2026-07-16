@@ -1,0 +1,16 @@
+import{r as f,j as t}from"./iframe-B7XFBmB3.js";import"./preload-helper-PPVm8Dsz.js";const h="Segmenter"in Intl?new Intl.Segmenter(void 0,{granularity:"grapheme"}):null;function x(r){return h?[...h.segment(r)].length:[...r].length}function i({text:r,count:g,max:c,a11yText:u="characters used",inputRef:n,children:l,...v}){const d=g??x(r??""),m=d>c;return f.useEffect(()=>{const e=n?.current;if(!e)return;const p=e.getAttribute("aria-live");return()=>{p===null?e.removeAttribute("aria-live"):e.setAttribute("aria-live",p)}},[n]),f.useEffect(()=>{const e=n?.current;e&&e.setAttribute("aria-live",m?"polite":"off")},[n,m]),t.jsx("span",{...v,children:l!==void 0?l:t.jsxs(t.Fragment,{children:[d,"/",c,u&&t.jsxs(t.Fragment,{children:[" ",t.jsx("span",{className:"clipped",children:u})]})]})})}try{i.displayName="EvoCharacterCount",i.__docgenInfo={description:"",displayName:"EvoCharacterCount",props:{text:{defaultValue:null,description:"",name:"text",required:!1,type:{name:"string"}},count:{defaultValue:null,description:"",name:"count",required:!1,type:{name:"number"}},max:{defaultValue:null,description:"",name:"max",required:!0,type:{name:"number"}},a11yText:{defaultValue:{value:"characters used"},description:'Clipped text for screen readers. English default to be overridden is\n`"characters used"`. Pass `null` explicitly _only_ if alternative\naccessibility information is present.',name:"a11yText",required:!1,type:{name:"string"}},inputRef:{defaultValue:null,description:"",name:"inputRef",required:!1,type:{name:"CharacterCountInputRef"}}}}}catch{}const _={title:"building blocks/evo-character-count",component:i,tags:["autodocs"],parameters:{docs:{description:{component:`
+Displays the number of grapheme characters in text relative to a maximum.
+
+## Usage
+
+\`\`\`tsx
+import { EvoCharacterCount } from "@evo-web/react/character-count";
+\`\`\`
+        `}}},argTypes:{text:{control:"text",description:"Text whose grapheme characters are counted. Required unless count is provided."},count:{control:"number",description:"Manual count used instead of calculating from text."},max:{control:"number",description:"Maximum number of characters allowed."},a11yText:{type:{name:"string",required:!0},control:"text",description:'Clipped text announced after the count. English default to be overridden is "characters used". Pass `null` explicitly only if alternative accessibility information is present.'},inputRef:{control:!1,description:'Reference to the associated input or textarea. Its `aria-live` is set to "polite" when the count exceeds the maximum.'},children:{control:!1,description:"Custom content that replaces the default count display."}},args:{text:"Hello world",max:120,a11yText:"characters used"}},a={},y="Custom",s=x(y),o={args:{text:void 0,count:s,max:120,children:`${s} of 120 (${120-s} remaining)`}};a.parameters={...a.parameters,docs:{...a.parameters?.docs,source:{originalSource:"{}",...a.parameters?.docs?.source}}};o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`{
+  args: {
+    text: undefined,
+    count: customCount,
+    max: 120,
+    children: \`\${customCount} of 120 (\${120 - customCount} remaining)\`
+  }
+}`,...o.parameters?.docs?.source}}};const E=["Default","CustomContent"];export{o as CustomContent,a as Default,E as __namedExportsOrder,_ as default};

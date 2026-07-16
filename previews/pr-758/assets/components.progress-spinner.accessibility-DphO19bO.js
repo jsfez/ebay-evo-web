@@ -1,0 +1,2 @@
+import{a,w as s,hy as n,hz as o,hA as $,i as e}from"./_ChpE6uJx.js";import"./_BmNOFfWY.js";import{$ as _,a as c,b as m,c as p}from"./_DhU5pUYs.js";import"./_CkwUPoWk.js";const u=t=>{$(t.a)},i=s("aTxHqEH",(t=>`<!>${t}<!>`)(o),(t=>`b/${t}&b`)(n),u),r=t=>{m(t.a),p(t.a,i(t))};a("Y6X9rcK",(t=>`<!>${t}<!>`)(c),(t=>`b/${t}&b`)(_),r);e();
+//# sourceMappingURL=components.progress-spinner.accessibility-DphO19bO.js.map
