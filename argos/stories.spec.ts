@@ -72,12 +72,33 @@ async function settle(page: Page) {
   });
 }
 
+/**
+ * Let transitions that have an end actually end. A resize restarts them, and
+ * they move pixels without touching the markup, so the settle loop is blind to
+ * them. Infinite animations are left alone: Argos freezes those at capture.
+ */
+async function waitForFiniteAnimations(page: Page) {
+  await page.evaluate(async () => {
+    const running = document.getAnimations().filter((animation) => {
+      if (animation.playState !== "running") return false;
+      const timing = animation.effect?.getComputedTiming();
+      return typeof timing?.endTime === "number" && isFinite(timing.endTime);
+    });
+    if (running.length === 0) return;
+    await Promise.race([
+      Promise.all(running.map((animation) => animation.finished.catch(() => {}))),
+      new Promise((resolve) => setTimeout(resolve, 2000)),
+    ]);
+  });
+}
+
 async function stabilize(page: Page, width: number) {
   await page.setViewportSize({ width, height: HEIGHT });
   await page.evaluate(() => document.fonts.ready);
   // Wake every size observer once the real fonts are in, then let it settle.
   await page.setViewportSize({ width, height: HEIGHT + 1 });
   await page.setViewportSize({ width, height: HEIGHT });
+  await waitForFiniteAnimations(page);
   await settle(page);
   await pauseSvgAnimations(page);
 }
