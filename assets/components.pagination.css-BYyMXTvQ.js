@@ -1,0 +1,2 @@
+import{f as a,w as n,gR as s,gS as o,gT as $,i as e}from"./_51DPGbzU.js";import"./_CvB6utsz.js";import{$ as _,a as m,b as i,c as p}from"./_P-E-hB4W.js";import"./_BQohpu4U.js";const u=t=>{$(t.a)},c=n("ixhnrm6",(t=>`<!>${t}<!>`)(o),(t=>`b/${t}&b`)(s),u),r=t=>{i(t.a),p(t.a,c(t))};a("LDMUQAA",(t=>`<!>${t}<!>`)(m),(t=>`b/${t}&b`)(_),r);e();
+//# sourceMappingURL=components.pagination.css-BYyMXTvQ.js.map
