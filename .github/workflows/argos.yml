@@ -1,0 +1,44 @@
+name: Argos Visual Testing
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: "argos-${{ github.head_ref || github.ref }}"
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  # Argos authenticates through GitHub OIDC, so there is no token to store.
+  id-token: write
+
+jobs:
+  argos:
+    name: Argos Snapshots
+    # Pinned: playwright's --with-deps still asks for libasound2 on 24.04.
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          # Argos walks the history to resolve the base build; blob:none keeps
+          # that cheap on a repository this size.
+          fetch-depth: 0
+          filter: blob:none
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "lts/*"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Storybook
+        run: npm run build:storybook -w packages/skin
+
+      - name: Run Argos
+        run: npx playwright test --config argos/playwright.config.ts
