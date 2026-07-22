@@ -38,6 +38,9 @@
     min-width: 124px;
     padding: 12px;
 }
+.table tbody tr:nth-child(2n) :where(th, td) {
+    background-color: var(--color-background-secondary);
+}
 .table th {
     white-space: nowrap;
 }

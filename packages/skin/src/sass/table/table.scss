@@ -50,6 +50,11 @@ $density-relaxed-img-radius: 8px;
     padding: $density-default-padding;
 }
 
+// alternating row shading, to keep long rows readable across wide tables
+.table tbody tr:nth-child(even) :where(th, td) {
+    background-color: var(--color-background-secondary);
+}
+
 .table th {
     white-space: nowrap;
 }
