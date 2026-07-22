@@ -73,6 +73,7 @@
     "@octokit/rest": "^22.0.0",
     "@percy/cli": "^1.31.7",
     "@percy/storybook": "^9.1.0",
+    "@playwright/test": "1.60.0",
     "@rollup/plugin-typescript": "^12.3.0",
     "@storybook/addon-a11y": "^10.1.11",
     "@storybook/addon-docs": "^10.1.11",
